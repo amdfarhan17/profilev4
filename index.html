@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farhan A — MCA Student, Software & Technology Enthusiast</title>
+    <meta
+      name="description"
+      content="Personal website of Farhan A, an MCA student at Arignar Anna College, Krishnagiri, exploring full-stack software development, AI, Generative AI, cloud computing, IoT, and networking."
+    />
+    <meta name="author" content="Farhan A" />
+    <meta
+      name="keywords"
+      content="Farhan A, MCA Student, Krishnagiri, Full-Stack Developer, AI, IoT, React, Node.js, Arignar Anna College, Grand Security Systems"
+    />
+    <link rel="canonical" href="https://amdfarhan.netlify.app/" />
+
+    <!-- Open Graph / Social Media Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://amdfarhan.netlify.app/" />
+    <meta property="og:title" content="Farhan A — Exploring Technology. Building Ideas. Creating Solutions." />
+    <meta
+      property="og:description"
+      content="MCA student at Arignar Anna College, Krishnagiri. Building full-stack applications, AI-powered learning tools, IoT monitoring systems, and practical digital solutions."
+    />
+    <meta property="og:site_name" content="Farhan A" />
+    <meta property="og:image" content="https://amdfarhan.netlify.app/images/farhan-profile.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Farhan A — Personal Website" />
+    <meta
+      name="twitter:description"
+      content="MCA student interested in software development, AI, IoT, cloud computing, and networking."
+    />
+
+    <!-- Editorial Typography: Plus Jakarta Sans, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Theme initialization before first paint to avoid FOUC -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('farhan-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
